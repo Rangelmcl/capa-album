@@ -5,7 +5,8 @@ Entrega 01 do meu portfólio — Técnico de Informática para a Internet (SESI,
 - **Data:** 20 de fevereiro de 2026
 - **Status:** Concluída
 
-![Capa do álbum: lírios-aranha vermelhos sobre fundo preto, com o kanji 愛 e a frase sobre amar](capa.png)
+<img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/8949bf0e-d7ea-4ec0-9582-e242fb921e88" />
+
 
 ## Sobre a entrega
 
